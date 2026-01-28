@@ -1,0 +1,26 @@
+query_id,query_text,relevant_case_ids,query_type
+1,Appeal challenging conviction under Section 302 IPC where accused claims self-defence and right of private defence,SC_1980_0898|SC_2015_0013|SC_2015_0021,semantic
+2,Constitutional validity of Aadhaar scheme and questions about fundamental right to privacy,SC_2017_4161|SC_2018_494,semantic
+3,Writ petition challenging arbitrary detention and violation of personal liberty under Article 21,SC_2017_4161|SC_1978_0597|SC_1996_0416,semantic
+4,Challenge to laws criminalizing consensual relations between adults on grounds of equality and dignity,SC_2018_4321|SC_2013_0001,semantic
+5,Public interest litigation challenging religious practices that discriminate against women in places of worship,SC_2018_0243,semantic
+6,Cases involving interpretation of fundamental rights in the context of state surveillance and data protection,SC_2017_4161|SC_2018_494|SC_1978_0597,semantic
+7,Constitutional challenge to government schemes requiring biometric identification for access to welfare benefits,SC_2018_494|SC_2017_4161,semantic
+8,Death penalty constitutional validity deterrence effect mitigating circumstances under Section 302 IPC,SC_1980_0898|SC_2015_0013|SC_2011_1290,semantic
+9,Right to die with dignity euthanasia living will end-of-life decisions,SC_2011_1290|SC_2018_0909,semantic
+10,Article 21 right to privacy fundamental right constitutional validity,SC_2017_4161|SC_2018_494|SC_1978_0597,keyword
+11,Section 377 IPC consensual same-sex relations decriminalization,SC_2018_4321|SC_2013_0001,keyword
+12,Article 14 Article 15 gender discrimination equality,SC_2018_0243|SC_2017_4161|SC_2018_4321,keyword
+13,Aadhaar biometric surveillance privacy data protection,SC_2018_494|SC_2017_4161,keyword
+14,Article 25 religious freedom temple entry women,SC_2018_0243|SC_2017_4609,keyword
+15,nine-judge bench constitutional interpretation privacy,SC_2017_4161|SC_2007_0001,keyword
+16,Article 19 Article 21 dignity liberty autonomy,SC_2017_4161|SC_2018_4321|SC_1978_0597,keyword
+17,Section 302 IPC murder circumstantial evidence conviction,SC_1980_0898|SC_2015_0013|SC_2015_0021,keyword
+18,Article 14 equality before law,SC_2017_4161|SC_2018_494|SC_2018_4321|SC_2018_0243|SC_1992_0477,provision
+19,Article 21 right to life and personal liberty,SC_2017_4161|SC_2018_494|SC_2018_4321|SC_1978_0597|SC_1996_0416,provision
+20,Article 19 freedom of speech and expression,SC_2017_4161|SC_2015_167|SC_1978_0597,provision
+21,Section 377 Indian Penal Code,SC_2018_4321|SC_2013_0001,provision
+22,Article 15 prohibition of discrimination,SC_2018_4321|SC_2018_0243|SC_1992_0477,provision
+23,Article 25 freedom of conscience and religion,SC_2018_0243|SC_2017_4609|SC_2019_0009,provision
+24,Section 302 Indian Penal Code murder,SC_1980_0898|SC_2015_0013|SC_2015_0021|SC_2015_0025,provision
+25,Article 32 writ jurisdiction Supreme Court,SC_1973_1461|SC_2017_4161|SC_1978_0597,provision
